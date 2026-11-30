@@ -5,7 +5,7 @@ const SignIn = () => {
   return (
     <View>
       <Text>SignIn</Text>
-      <Link href="/(auth)/SingUp">Create Account</Link>
+      <Link href="/(auth)/SignUp">Create Account</Link>
     </View>
   );
 };
