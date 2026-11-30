@@ -1,7 +1,7 @@
 import { Link } from "expo-router";
 import { Text, View } from "react-native";
 
-const SingUp = () => {
+const SignUp = () => {
   return (
     <View>
       <Text>SignUp</Text>
@@ -10,5 +10,5 @@ const SingUp = () => {
   );
 };
 
-export default SingUp;
+export default SignUp;
                   
