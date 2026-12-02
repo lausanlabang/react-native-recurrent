@@ -26,7 +26,6 @@ export default function App() {
   return (
     <SafeAreaView className="flex-1 bg-background p-5">
       <FlatList
-        className="flex-1"
         ListHeaderComponent={() => (
           <>
             <View className="home-header">
